@@ -1,0 +1,12 @@
+button{
+    background-color: transparent;
+    border: transparent;
+    z-index: -2;
+    height: 100vh;
+    width: 10vw;
+}
+
+
+.derecha{
+    float: right;
+}
